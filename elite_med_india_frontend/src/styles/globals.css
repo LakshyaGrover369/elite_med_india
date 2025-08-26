@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global resets */
+html,
+body {
+  @apply bg-brand-light text-slate-800 scroll-smooth;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+::selection {
+  @apply bg-brand-gold/30;
+}
+
+.container-responsive {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+/* Fancy gradient divider */
+.hr-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(13, 148, 136, 0),
+    rgba(13, 148, 136, 1),
+    rgba(224, 168, 46, 1),
+    rgba(19, 78, 74, 1),
+    rgba(13, 148, 136, 0)
+  );
+  height: 1px;
+  width: 100%;
+}
